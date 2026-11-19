@@ -5,7 +5,7 @@ Independent developer of free Mac apps, developer tools and 3D printing tools. P
 ## Mac apps
 
 - [Beckon](https://danielyaa5.github.io/beckon/): ring your iPhone, iPad, AirPods or Apple Watch from the Mac menu bar, a desktop widget, a keyboard shortcut or Siri.
-- [Cloud Media Shrinker](https://danielyaa5.github.io/photo-review/): find what's filling iCloud Photos, then shrink big videos (keeping HDR) or clear what you don't need.
+- [Cloud Media Shrinker](https://danielyakobian.com/cloud-media-shrinker/): find what's filling iCloud Photos, then shrink big videos (keeping HDR) or clear what you don't need.
 - [Print Progress](https://danielyaa5.github.io/3d-printer-widget/): 3D printer progress and temperatures in Mac and iPhone widgets, for Bambu Lab, Klipper, Creality, OctoPrint, PrusaLink and more.
 - [TagTracker](https://danielyaa5.github.io/tagtracker/): explore your local AirTag location history on maps on your Mac.
 
